@@ -1,4 +1,7 @@
 
+"""LEGACY (v1, 2025): precomputed OpenAI embeddings for the original RAG prototype.
+Not used by the current on-device app; kept for reference. See README."""
+
 import json
 import numpy as np
 import os

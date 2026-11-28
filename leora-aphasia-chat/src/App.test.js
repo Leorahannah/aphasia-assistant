@@ -1,8 +1,9 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import App from "./App";
 
-test('renders learn react link', () => {
+// With no saved profile, the app opens on calibration.
+test("shows calibration for a new user", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText(/let's learn how you talk/i)).toBeInTheDocument();
+  expect(screen.getByPlaceholderText(/your first name/i)).toBeInTheDocument();
 });

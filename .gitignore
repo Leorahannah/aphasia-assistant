@@ -15,3 +15,7 @@ leora_texts.json
 
 # VS Code settings
 .vscode/
+
+# Personal voice profiles & fine-tuning data (never commit)
+profiles/
+.venv/
